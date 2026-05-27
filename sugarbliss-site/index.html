@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sugar Bliss</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="rainbow-stripe"></div>
+  <header>
+    
+    <nav class="navbar">
+      <div class="navbar__logo">Sugar Bliss</div>
+      <ul class="navbar__links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#produtos" class="navbar__cta">Comprar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+    <div class="confetti"></div>
+
+    <div class="hero__content">
+      <span class="hero__badge">🌍 Importados de verdade</span>
+      <h1 class="hero__title">
+        Doces que você<br>
+        <span class="c-coral">nunca provou</span><br>
+        e <span class="c-purple">vai amar</span>
+      </h1>
+      <p class="hero__desc">
+        A <strong>Sugar Bliss</strong> trouxe os doces mais hypados do mundo para o Brasil. — Autênticos e
+        prontos pra chegar na sua porta. 🍭
+      </p>
+      <div class="hero__buttons">
+        <a href="#produtos" class="btn btn--pink">Ver todos os produtos</a>
+        <a href="#sobre" class="btn btn--outline">Sobre nós</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-inner">
+      <span><span class="dot">●</span> Frete para todo o Brasil</span>
+      <span><span class="dot">●</span> Produtos 100% autênticos</span>
+      <span><span class="dot">●</span> Cupom SUGARBLISS10 → 10% OFF na primeira compra</span>
+      <span><span class="dot">●</span> Frete para todo o Brasil</span>
+      <span><span class="dot">●</span> Produtos 100% autênticos</span>
+      <span><span class="dot">●</span> Cupom SUGARBLISS10 → 10% OFF na primeira compra</span>
+    </div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-item__icon">📦</div>
+      <span class="stat-item__num">+1.000</span>
+      <span class="stat-item__label">Pedidos entregues</span>
+    </div>
+    <div class="stat-item">
+      <div class="stat-item__icon">🍭</div>
+      <span class="stat-item__num">Diversos</span>
+      <span class="stat-item__label">Produtos importados</span>
+    </div>
+    <div class="stat-item">
+      <div class="stat-item__icon">🌎</div>
+      <span class="stat-item__num">5 países</span>
+      <span class="stat-item__label">De origem</span>
+    </div>
+    <div class="stat-item">
+      <div class="stat-item__icon">⭐</div>
+      <span class="stat-item__num">4.9 / 5</span>
+      <span class="stat-item__label">Avaliação média</span>
+    </div>
+  </div>
+
+  <section class="section" id="produtos">
+    <div class="section__header">
+      <span class="section__tag tag--pink">🔥 Produtos</span>
+      <h2 class="section__title">Os favoritos da galera</h2>
+      <p class="section__subtitle">Escolha os seus e surpreenda-se!</p>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card">
+        <span class="product-card__badge badge--coral">🔥 Hype</span>
+        <div class="product-card__image">🥜</div>
+        <div class="product-card__body">
+          <p class="product-card__origin">🇺🇸 Estados Unidos</p>
+          <h3 class="product-card__name">Reese's Cups</h3>
+          <p class="product-card__desc">Chocolate ao leite recheado com pasta de amendoim. A combinação mais viciante do mundo.</p>
+          <div class="product-card__footer">
+            <p class="product-card__price"><small>R$</small> 22,90</p>
+            <button type="button" class="btn-add">+ Carrinho</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="product-card__badge badge--mint">😬 Azedinho</span>
+        <div class="product-card__image">🍋</div>
+        <div class="product-card__body">
+          <p class="product-card__origin">🇺🇸 Estados Unidos</p>
+          <h3 class="product-card__name">Sour Patch Kids</h3>
+          <p class="product-card__desc">Primeiro azedo, depois doce. Os gominhos mais comentados das redes sociais.</p>
+          <div class="product-card__footer">
+            <p class="product-card__price"><small>R$</small> 18,90</p>
+            <button type="button" class="btn-add">+ Carrinho</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="product-card__badge badge--purple">👑 MrBeast</span>
+        <div class="product-card__image">🍫</div>
+        <div class="product-card__body">
+          <p class="product-card__origin">🇺🇸 Estados Unidos</p>
+          <h3 class="product-card__name">Feastables</h3>
+          <p class="product-card__desc">O chocolate do MrBeast! Feito com ingredientes simples e sabor incrível. Viral no mundo todo.</p>
+          <div class="product-card__footer">
+            <p class="product-card__price"><small>R$</small> 34,90</p>
+            <button type="button" class="btn-add">+ Carrinho</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="product-card__badge" style="background:var(--blue);color:var(--dark);">🌟 Exclusivo</span>
+        <div class="product-card__image">🍵</div>
+        <div class="product-card__body">
+          <p class="product-card__origin">🇯🇵 Japão</p>
+          <h3 class="product-card__name">Kit Kat Matcha</h3>
+          <p class="product-card__desc">Edição japonesa com chá verde. Raro, delicioso e impossível de achar no Brasil.</p>
+          <div class="product-card__footer">
+            <p class="product-card__price"><small>R$</small> 32,90</p>
+            <button type="button" class="btn-add">+ Carrinho</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="product-card">
+        <span class="product-card__badge badge--pink">🌶️ Picante</span>
+        <div class="product-card__image">🌮</div>
+        <div class="product-card__body">
+          <p class="product-card__origin">🇲🇽 México</p>
+          <h3 class="product-card__name">Takis Fuego</h3>
+          <p class="product-card__desc">Salgadinhos enrolados com chili e limão super intenso. Aceita o desafio?</p>
+          <div class="product-card__footer">
+            <p class="product-card__price"><small>R$</small> 24,90</p>
+            <button type="button" class="btn-add">+ Carrinho</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section style="padding: 60px 0;">
+    <div class="promo-banner">
+      <div>
+        <h2>Primeira compra? 10% de desconto! 🎉</h2>
+        <p>Use o cupom <strong>SUGARBLISS10</strong> no checkout e aproveite nossa seleção mais fresquinha de importados.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--why" id="sobre">
+    <div class="section__header">
+      <span class="section__tag tag--mint">✅ Nossos Diferenciais</span>
+      <h2 class="section__title">Por que escolher a Sugar Bliss?</h2>
+      <p class="section__subtitle">Entregando a experiência que você nunca vai esquecer.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-card__dot">🛡️</div>
+        <h3 class="why-card__title">100% Autêntico</h3>
+        <p class="why-card__desc">Importamos direto dos países de origem. Sem falsificação. O produto original chegando na sua mão.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__dot">⚡</div>
+        <h3 class="why-card__title">Entrega Rápida</h3>
+        <p class="why-card__desc">Estoque local no Brasil. Pedido feito hoje, sai em até 24h com rastreamento para todo o Brasil.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__dot">🔄</div>
+        <h3 class="why-card__title">Troca Garantida</h3>
+        <p class="why-card__desc">Qualquer problema, a gente resolve sem burocracia. Nossa política é simples.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-card__dot">🆕</div>
+        <h3 class="why-card__title">Novidades Sempre</h3>
+        <p class="why-card__desc">Fique de olho em nossas redes sociais.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__header">
+      <span class="section__tag tag--purple">💬 Avaliações</span>
+      <h2 class="section__title">O que a galera está dizendo</h2>
+      <p class="section__subtitle">Mais de 1.000 pedidos entregues e clientes apaixonados pela Sugar Bliss.</p>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">
+          <span class="star">★★★★★</span>
+        </div>
+        <p class="testimonial-card__text">"Nunca pensei que conseguiria comer Reese's no Brasil sem pagar uma fortuna, embalagem perfeita. Recomendo demais!"</p>
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar av--1">JL</div>
+          <div>
+            <p class="testimonial-card__name">João Lucas</p>
+            <p class="testimonial-card__city">João Pessoa, PB</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__stars">
+          <span class="star">★★★★★</span>
+        </div>
+        <p class="testimonial-card__text">"O Kit Kat de Matcha é de outro mundo! Nunca imaginei que existia algo tão diferente. Já fiz meu segundo pedido."</p>
+        <!-- CORREÇÃO 2: estrutura de tags corrigida -->
+        <div class="testimonial-card__author">
+          <div class="testimonial-card__avatar av--2">MA</div>
+          <div>
+            <p class="testimonial-card__name">Luisa</p>
+            <p class="testimonial-card__city">São Paulo, SP</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="newsletter__inner">
+      <div class="newsletter__icon">🍬</div>
+      <h2>Seja o primeiro a saber das novidades!</h2>
+      <p>Cadastre seu e-mail e receba alertas de novos importados, promoções e cupons exclusivos da Sugar Bliss.</p>
+      <div class="newsletter__form">
+        <input type="email" placeholder="seu@email.com" />
+        <button type="button">Quero receber!</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="logo">Sugar Bliss</span>
+        <p>Trazemos os doces mais hypeados do mundo para o Brasil. Importado de verdade.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Loja</h4>
+        <ul>
+          <li><a href="#produtos">Todos os produtos</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#sobre">Sobre nós</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Suporte</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Trocas e Devoluções</a></li>
+          <li><a href="#">Rastrear pedido</a></li>
+          <li><a href="#">Fale conosco</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Sugar Bliss. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
